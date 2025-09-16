@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Truss30 — Soluciones en Estructuras</title>
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome (iconos) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <!-- Tus estilos -->
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <header id="navbar" class="navbar">
+      <div class="container nav-inner">
+        <div class="logo">
+          <span class="logo-square">30</span>
+          <span class="logo-text">Truss30</span>
+        </div>
+
+        <nav class="nav">
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#quienes">Quiénes</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+        <button class="nav-cta btn-small" onclick="location.href='#contacto'">
+          Contactar
+        </button>
+      </div>
+    </header>
+
+    <!-- HERO / SECCIÓN PRINCIPAL -->
+    <main>
+      <section id="inicio" class="hero">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="container hero-inner">
+          <div class="hero-grid">
+            <div class="hero-image animate-on-scroll">
+              <img src="images/30años.png" alt="Estructura truss" />
+            </div>
+
+            <div class="hero-text animate-on-scroll delay-100">
+              <div class="years">
+                <div class="years-box">30</div>
+                <div class="years-label">Años de<br />Experiencia</div>
+              </div>
+
+              <h1>
+                <span class="accent">Ferias</span> Nacionales e Internacionales
+              </h1>
+
+              <blockquote class="hero-quote">
+                “Nuestro futuro es seguir creciendo como empresa a través de la
+                instalación eléctrica y estructural tipo truss dando al cliente
+                el mejor servicio”
+              </blockquote>
+
+              <p class="byline">CEO, fundador</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT INFO CARDS -->
+      <!-- CONTACT INFO CARDS -->
+      <section class="contact-cards container">
+        <a href="tel:961228522" class="card contact-card animate-on-scroll">
+          <div class="card-icon">
+            <i class="fa-solid fa-phone"></i>
+          </div>
+          <div>
+            <div class="card-label">Teléfono</div>
+            <div class="card-value">961 228 522</div>
+          </div>
+        </a>
+
+        <a
+          href="mailto:info@truss30.com"
+          class="card contact-card animate-on-scroll delay-50"
+        >
+          <div class="card-icon">
+            <i class="fa-solid fa-envelope"></i>
+          </div>
+          <div>
+            <div class="card-label">Email</div>
+            <div class="card-value">info@truss30.com</div>
+          </div>
+        </a>
+
+        <a
+          href="https://www.linkedin.com/company/truss30"
+          target="_blank"
+          class="card contact-card animate-on-scroll delay-100"
+        >
+          <div class="card-icon">
+            <i class="fa-brands fa-linkedin"></i>
+          </div>
+          <div>
+            <div class="card-label">Nuestro LinkedIn</div>
+            <div class="card-value">linkedin.com/truss30</div>
+          </div>
+        </a>
+      </section>
+
+      <!-- NUESTROS PROYECTOS (Galería) -->
+      <section id="proyectos" class="section container">
+        <h2 class="section-title animate-on-scroll">Nuestros Proyectos</h2>
+        <p class="section-sub animate-on-scroll delay-50">
+          Diseño y calidad en nuestras estructuras truss e iluminación hacen de
+          nuestros proyectos un éxito.
+        </p>
+
+        <div class="gallery-grid">
+          <div class="gallery-item animate-on-scroll">
+            <img src="images/turismo-londres-15-4.jpg" alt="Proyecto 1" />
+            <div class="overlay">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <span>Turismo Londres</span>
+            </div>
+          </div>
+          <div class="gallery-item animate-on-scroll delay-50">
+            <img src="images/mexico-cumbre-suiza1.jpg" alt="Proyecto 2" />
+            <div class="overlay">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <span>México</span>
+            </div>
+          </div>
+          <div class="gallery-item animate-on-scroll delay-100">
+            <img src="images/5PHOTO-2018-11-04-22-01-31.jpg" alt="Proyecto 3" />
+            <div class="overlay">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <span>España</span>
+            </div>
+          </div>
+          <div class="gallery-item animate-on-scroll delay-150">
+            <img src="images/istobal-munich-1.jpg" alt="Proyecto 4" />
+            <div class="overlay">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <span>Estructuras</span>
+            </div>
+          </div>
+
+          <!-- Segunda fila -->
+          <div class="gallery-item animate-on-scroll">
+            <img src="images/IMG_20180917_160759.jpg" alt="Proyecto 5" />
+            <div class="overlay">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <span>Munich</span>
+            </div>
+          </div>
+          <div class="gallery-item animate-on-scroll">
+            <img src="images/Tedae-paris-2015-8-1.jpg" alt="Paris" />
+            <div class="overlay">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <span>París</span>
+            </div>
+          </div>
+          <div class="gallery-item animate-on-scroll">
+            <img src="images/standcanarias.jpg" alt="Tenerife" />
+            <div class="overlay">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <span>Tenerife</span>
+            </div>
+          </div>
+          <div class="gallery-item animate-on-scroll">
+            <img src="images/turismo-londres.jpg" alt="Turismo Londres" />
+            <div class="overlay">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <span>Turismo Londres</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICIOS -->
+      <section id="servicios" class="section bg-soft">
+        <div class="container">
+          <h2 class="section-title animate-on-scroll">Nuestros Servicios</h2>
+          <p class="section-sub animate-on-scroll delay-50">
+            Ofrecemos soluciones integrales en estructuras truss y montaje de
+            eventos.
+          </p>
+
+          <div class="services-grid">
+            <div class="service-card animate-on-scroll">
+              <div class="service-icon">
+                <i class="fa-solid fa-pencil-ruler"></i>
+              </div>
+              <h3>Diseño</h3>
+              <p>
+                Proyectos personalizados cumpliendo normas y máxima seguridad.
+              </p>
+            </div>
+
+            <div class="service-card animate-on-scroll delay-50">
+              <div class="service-icon">
+                <i class="fa-solid fa-hammer"></i>
+              </div>
+              <h3>Construcción</h3>
+              <p>
+                Montaje y ejecución con materiales certificados de alta calidad.
+              </p>
+            </div>
+
+            <div class="service-card animate-on-scroll delay-100">
+              <div class="service-icon">
+                <i class="fa-solid fa-lightbulb"></i>
+              </div>
+              <h3>Consultoría</h3>
+              <p>Asesoría técnica y planificación integral para tu proyecto.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACTO / FORM -->
+      <section id="contacto" class="section container">
+        <h2 class="section-title animate-on-scroll">Contacto</h2>
+        <p class="section-sub animate-on-scroll delay-50">
+          ¿Tienes un proyecto? Cuéntanos y te contactamos.
+        </p>
+
+        <form
+          class="contact-form animate-on-scroll delay-100"
+          onsubmit="event.preventDefault(); alert('Formulario simulado — reemplaza por funcionalidad real');"
+        >
+          <div class="form-row">
+            <input type="text" placeholder="Tu nombre" required />
+            <input type="email" placeholder="Tu email" required />
+          </div>
+          <textarea placeholder="Tu mensaje" rows="5" required></textarea>
+          <div class="form-actions">
+            <button class="btn">Enviar mensaje</button>
+            <a class="btn btn-outline" href="mailto:info@truss30.com"
+              >Enviar email</a
+            >
+          </div>
+        </form>
+      </section>
+    </main>
+
+   <!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-inner">
+    
+    <!-- Columna 1 -->
+    <div class="footer-col">
+      <h4>TRUSS 30 S.L.</h4>
+      <img src="images/truss30_black-150x150.png" alt="Truss30 Logo" class="footer-logo" />
+    </div>
+
+    <!-- Columna 2 -->
+    <div class="footer-col">
+      <h4>INFORMACIÓN</h4>
+      <ul class="footer-contact">
+        <li><i class="fa-solid fa-location-dot"></i> Calle Algepser 64, Paterna, 46980</li>
+        <li><i class="fa-solid fa-phone"></i> +34 961 228 522</li>
+        <li><i class="fa-solid fa-envelope"></i> info@truss30.com</li>
+      </ul>
+    </div>
+
+    <!-- Columna 3 -->
+    <div class="footer-col">
+      <h4>NUESTROS PRODUCTOS</h4>
+      <ul>
+        <li>Trusses</li>
+        <li>Iluminación</li>
+        <li>Perfilería y tiras LED</li>
+      </ul>
+    </div>
+
+    <!-- Columna 4 -->
+    <div class="footer-col">
+      <h4>ÚLTIMAS NOTICIAS</h4>
+      <div class="footer-news">
+        <div class="news-item">
+          <img src="images/ferias.png" alt="Noticia 1" />
+          <div>
+            <p>Ferias Internacionales</p>
+            <span><i class="fa-regular fa-clock"></i> 23/04/2019</span>
+          </div>
+        </div>
+        <div class="news-item">
+          <img src="images/bienvenido.png" alt="Noticia 2" />
+          <div>
+            <p>Bienvenido a Truss 30 S.L.</p>
+            <span><i class="fa-regular fa-clock"></i> 23/04/2019</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom -->
+  <div class="footer-bottom">
+    <p>
+      <a href="#">Política de privacidad y aviso legal</a> | 
+      <a href="#">Política de cookies</a>
+    </p>
+    <p>© 2025 Truss 30 S.L. Todos los derechos reservados</p>
+
+    <div class="footer-social">
+      <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+    </div>
+  </div>
+</footer>
+
+
+    <!-- SCRIPTS: navbar scroll + intersection animations -->
+    <script>
+      // Navbar background toggle on scroll
+      const navbar = document.getElementById("navbar");
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 40) navbar.classList.add("nav-solid");
+        else navbar.classList.remove("nav-solid");
+      });
+
+      // IntersectionObserver for .animate-on-scroll
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("in-view");
+            }
+          });
+        },
+        { threshold: 0.12 }
+      );
+
+      document
+        .querySelectorAll(".animate-on-scroll")
+        .forEach((el) => observer.observe(el));
+
+      // Add delay classes to elements with .delay-* to stagger
+      document.querySelectorAll('[class*="delay-"]').forEach((el) => {
+        const cls = [...el.classList].find((c) => c.startsWith("delay-"));
+        if (!cls) return;
+        const ms = parseInt(cls.split("-")[1]) || 50;
+        el.style.transitionDelay = ms / 1000 + "s";
+      });
+    </script>
+    <script>
+      // Seleccionamos todas las tarjetas
+      const cards = document.querySelectorAll(".contact-card");
+
+      cards.forEach((card) => {
+        card.addEventListener("mouseenter", () => {
+          card.style.transition = "all 0.3s ease";
+          card.style.transform = "scale(1.07)";
+          card.style.background = "#21a93d"; // verde más oscuro
+          card.style.boxShadow = "0 24px 56px rgba(40,195,74,0.3)";
+        });
+
+        card.addEventListener("mouseleave", () => {
+          card.style.transition = "all 0.3s ease";
+          card.style.transform = "scale(1)";
+          card.style.background = "var(--green)";
+          card.style.boxShadow = "0 14px 36px rgba(40,195,74,0.14)";
+        });
+      });
+    </script>
+  </body>
+</html>
